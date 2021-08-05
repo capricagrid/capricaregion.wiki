@@ -1,8 +1,8 @@
-https://caprica.1studi.ru
+"CapricaHypergrid website":https://caprica.1studi.ru
 
-https://cg.1studi.ru
+"Web interface & Avatar registration":https://cg.1studi.ru
 
-https://www.facebook.com/capricagrid/
+"Facebook":https://www.facebook.com/capricagrid/
 
-https://twitter.com/CapricaGrid
+"Twitter":https://twitter.com/CapricaGrid
 
